@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.skills {
+    margin-bottom: 20px;
+}
+
+.skill {
+    background: #e9ecef;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.find-btn {
+    width: 100%;
+    background: #28a745;
+    margin-bottom: 25px;
+}
+
+.job {
+    background: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+}
+
+.job h3 {
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.job p {
+    color: #666;
+    margin: 0 0 10px 0;
+    font-size: 14px;
+}
+
+.match {
+    color: #28a745;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.select {
+    width: 100%;
+    background: #6c757d;
+}
+
+.selected {
+    background: #d4edda;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.selected h4 {
+    margin: 0 0 15px 0;
+    color: #155724;
+}
+
+.apply {
+    background: #20c997;
+    width: 100%;
+}
+
+button:hover {
+    opacity: 0.9;
+}
