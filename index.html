@@ -3,43 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Job Matcher</title>
+    <title>Cloud Kitchen | Home Delivery</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Job Finder</h1>
-        <div class="input-section">
-            <input type="text" placeholder="Add your skill">
-            <button>Add</button>
+    <header>
+        <div class="logo">
+            <h1>Cloud Kitchen</h1>
         </div>
-        
-        <div class="skills">
-            <span class="skill">HTML</span>
-            <span class="skill">CSS</span>
-            <span class="skill">JavaScript</span>
+        <nav>
+            <a href="#home">Home🏠</a>
+            <a href="#menu">Menu📃</a>
+            <a href="#cart"> Cart🛒</a>
+            <a href="#about">About❓</a>
+            <a href="#contact">Contact📞</a>
+            
+        </nav>
+    </header>
+<div class="audio-section">
+    <h3>Kitchen Audio</h3>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Audio not supported
+    </audio>
+</div>
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Delicious Food Delivered</h2>
+            <p>Fresh meals cooked in our cloud kitchen</p>
+            <a href="#menu" class="order-btn">Order Now</a>
         </div>
-        
-        <button class="find-btn">Find Jobs</button>
-        
-        <div class="job">
-            <h3>Web Developer</h3>
-            <p>Tech Company • Remote</p>
-            <span class="match">85% Match</span>
-            <button class="select">Select</button>
+    </section>
+<div class="video-section">
+    <h3>Kitchen Video</h3>
+    <video controls width="100%">
+        <source src="video.mp4" type="video/mp4">
+        Video not supported
+    </video>
+</div>
+     <section id="menu" class="menu-section">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="item">
+                <img src="C:\Users\Ramya\OneDrive\Desktop\git_hub\wtwebsite\burger.webp" alt="Burger">
+                <h3>Classic Burger</h3>
+                <p>chicken patty with fresh vegetables</p>
+                <span class="price">₹99</span>
+                <button class="cart-btn" onclick="addToCart(event,'Item Name')">Add to cart🛒</button>
+            </div>
+            
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop" alt="Pizza">
+                <h3>classic Pizza</h3>
+                <p>Fresh tomato and mozzarella</p>
+                <span class="price">₹119</span>
+            <button class="cart-btn" onclick="addToCart(event,'Item Name')">Add to cart🛒</button>
+            </div>
+            <div class="item">
+                <img src="C:\Users\Ramya\OneDrive\Desktop\git_hub\wtwebsite\pasta.webp" alt="Pasta">
+                <h3> Pasta</h3>
+                <p>Creamy pasta with chicken</p>
+                <span class="price">₹149</span>
+            <button class="cart-btn" onclick="addToCart(event,'Item Name')">Add to cart🛒</button>
+            </div>
         </div>
-        
-        <div class="job">
-            <h3>UI Designer</h3>
-            <p>Design Studio • NYC</p>
-            <span class="match">72% Match</span>
-            <button class="select">Select</button>
+    </section>
+<div class="iframe-container">
+    <h3>Daily Specials</h3>
+    <iframe src="https://www.foodnetwork.com" width="100%" height="300"></iframe>
+    <p>Check out today's specials from Food Network</p>
+</div>
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p>📞 Phone: +91 7670880919</p>
+            <p>📧 Email: quickbites@cloudkitchen.com</p>
+            <p>📍 Location: Online Only - We Deliver!</p>
+            <p>⏰ Hours: 10AM - 10PM Daily</p>
         </div>
-        
-        <div class="selected">
-            <h4>Selected: Web Developer</h4>
-            <button class="apply">Apply Now</button>
-        </div>
-    </div>
+    </section>
+    
+    <footer>
+        <p>&copy; order delicious food now 🤤.</p>
+    </footer>
+<script src="node.js"></script>
 </body>
 </html>
